@@ -481,6 +481,15 @@ in
   };
   services.pipewire.wireplumber.configPackages = [];
 
+  # Example: Modify systemd-logind behavior
+  services.logind.settings.Login = {
+    HandlePowerKey = "suspend";      # Suspend when power button is pressed
+    HandleLidSwitch = "ignore";      # Do nothing when the laptop lid is closed
+    KillUserProcesses = false;       # Keep user sessions alive after logout
+    IdleAction = "suspend";          # Suspend after idle
+    IdleActionSec = "30min";         # Idle timeout (30 minutes)
+  };
+
   # -- Miscelanious Services --
   # mandb
   documentation = {
