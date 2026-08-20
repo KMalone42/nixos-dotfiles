@@ -34,5 +34,6 @@ in
   environment.systemPackages = with pkgs; [
     mpc
     rmpc
+    lmms # DAW similar to FL Studio (music production software)
   ];
 }

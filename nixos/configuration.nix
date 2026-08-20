@@ -185,6 +185,7 @@ in
     # Music
     mpc
     rmpc
+    lmms
 
     # Productivity
     # bitwarden-desktop # Password Manager; waiting for it to update electron
@@ -526,6 +527,16 @@ in
     "8.8.4.4"
   ];
   networking.search = [ ];
+
+  # Printing
+  services.printing.enable = true;
+  ## auto discovery
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    openFirewall = true;
+  };
+  # i use CUPS for printing
 
   # Openvpn (ovpn)
 
