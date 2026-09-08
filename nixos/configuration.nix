@@ -170,6 +170,7 @@ in
     wofi # dmenu replacement for wayland environments
     dunst # notification daemon
     kitty # terminal emulator
+    ghostty # Fast, native, feature-rich terminal emulator pushing modern features
     #cage # Dependency for Wayland based greetd setups
     #greetd.regreet # a greeter
 
@@ -208,6 +209,7 @@ in
     aider-chat # A basically universal ollama claude-code like client
     opencode # AI coding agent built for the terminal
     # android-studio-full # Official IDE for Android (stable channel)
+    inkcut # Control 2D plotters, cutters, engravers, and CNC machines
 
     # Homelabbing
     syncthing syncthingtray
