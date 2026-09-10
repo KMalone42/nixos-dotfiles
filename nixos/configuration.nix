@@ -456,6 +456,10 @@ in
   programs.hyprland.enable = true;
   services.dbus.enable = true;
   services.udev.enable = true;
+  # Silhouette Portrait 4
+  services.udev.extraRules = ''
+    ATTRS{idVendor}=="0b4d", ATTRS{idProduct}=="113f", MODE="0666"
+  '';
   xdg.portal = {
     enable = true;
     xdgOpenUsePortal = true;
