@@ -187,6 +187,11 @@ in
     mpc
     rmpc
     lmms
+    audacity
+
+    # Art
+    krita
+    blender # 3D Creation/Animation/Publishing System
 
     # Productivity
     # bitwarden-desktop # Password Manager; waiting for it to update electron
@@ -265,6 +270,7 @@ in
 
     # Black arch
     nmap
+    aircrack-ng # WiFi security auditing tools suite
 
 
     # Browser modding utils
@@ -369,6 +375,7 @@ in
     # Development
       #GNOME
       gitg # GNOME GUI client to view git repositories
+      nixfmt # Official formatter for Nix code
       # nix currently missing kommit sadge. 
 
 
